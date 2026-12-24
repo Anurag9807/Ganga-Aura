@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "833468824930",
+    "project_id": "ganga-aura",
+    "storage_bucket": "ganga-aura.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833468824930:android:49f78eb0fc15bc0f35003b",
+        "android_client_info": {
+          "package_name": "com.example.ganga_aura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUASmwL9ZUeeif4jcjC1NbPoTOZsP9GUM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
